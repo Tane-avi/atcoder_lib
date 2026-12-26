@@ -43,5 +43,8 @@ struct TopK {
 };
 
 /*
-TopK
+TopK st(x);で初期化(xは上位x個の和を取る)
+insertで値を突っ込む
+eraseで値を削除
+getで上位x個の和が出てくる
 */
